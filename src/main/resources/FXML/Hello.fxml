@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="Controller.HelloController"
+            prefHeight="700.0" prefWidth="700.0" stylesheets="@../CSS/style.css" fx:id="wlcBackGround" >
+    <center>
+        <HBox alignment="CENTER" spacing="10" >
+            <Button text="Register" onMouseClicked="#registerClicked" />
+            <Button text="Login" onMouseClicked="#loginClicked"/>
+            <Button text="play as guest" onMouseClicked="#loginAsGuest"/>
+        </HBox>
+    </center>
+
+</BorderPane>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.control.skin.ColorPickerSkin.PickerColorBox?>
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="View.GameLauncher"
+            prefHeight="700.0" prefWidth="1200.0" fx:id="anchorPane" id="anchorPane">
+    <Button text="pause" onMouseClicked="#pause" fx:id="pauseButton"/>
+    <VBox fx:id="dataBox">
+        <Label fx:id="remainingRespawns" onKeyPressed="#updateLabelText"/>
+        <Label fx:id="kills" onKeyPressed="#updateKills"/>
+
+    </VBox>
+    <VBox fx:id="pauseVbox" spacing="10" visible="false">
+        <Button text="Resume" onMouseClicked="#resume" fx:id="resumeButton"/>
+        <Button text="stop Music" onMouseClicked="#stopMusic"/>
+        <Button text="key Help" onMouseClicked="#showKeyHelps"/>
+        <Button text="change Music" onMouseClicked="#changeMusic"/>
+        <Button text="save And Quit" onMouseClicked="#saveAndQuit"/>
+        <Button text="quit" onMouseClicked="#quitWithoutSave"/>
+    </VBox>
+
+</AnchorPane>

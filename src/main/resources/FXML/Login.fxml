@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="Controller.LoginController"
+            prefHeight="700.0" prefWidth="700.0" stylesheets="@../CSS/style.css" fx:id="loginBackGround">
+
+    <center>
+        <VBox alignment="CENTER" maxWidth="300" spacing="20 ">
+            <Label text="Enter your data" alignment="TOP_CENTER" styleClass="headers"/>
+            <TextField promptText="username" fx:id="usernameFiled" id="abc123"/>
+            <TextField promptText="password" fx:id="passwordField"/>
+            <HBox alignment="BASELINE_CENTER" spacing="10">
+                <Button text="Reset" onMouseClicked="#Reset"/>
+                <Button text="login" onMouseClicked="#Login"/>
+                <Button text="Back" onMouseClicked="#goToHelloMenu"/>
+            </HBox>
+
+        </VBox>
+    </center>
+</BorderPane>

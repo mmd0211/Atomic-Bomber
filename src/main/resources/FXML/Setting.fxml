@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.control.skin.TabPaneSkin.TabControlButtons?>
+<?import javafx.collections.FXCollections?>
+<?import com.sun.javafx.scene.control.ContextMenuContent.MenuBox?>
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="View.SettingMenu"
+            prefHeight="700.0" prefWidth="700.0" stylesheets="@../CSS/style.css" fx:id="settingAnchorPane">
+
+    <MenuButton text="Dropdown Button" fx:id="chooseLevel" styleClass="menu-button">
+        <items>
+            <MenuItem text="EASY" onAction="#easy" styleClass="headers"/>
+            <MenuItem text="MEDIUM" onAction="#medium" styleClass="headers"/>
+            <MenuItem text="HARD" onAction="#hard" styleClass="headers"/>
+        </items>
+    </MenuButton>
+
+</AnchorPane>
